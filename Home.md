@@ -1,0 +1,1 @@
+Please visit the main [wiki.](https://github.com/fontyssmartwrist/smart_movement/wiki)
